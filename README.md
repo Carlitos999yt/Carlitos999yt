@@ -152,3 +152,4 @@ I'm a massive anime and series fan! My absolute favorites include:
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
 </div>
+:v
